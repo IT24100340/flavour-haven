@@ -1,0 +1,6 @@
+{
+  "name": "Flavour Haven",
+  "description": "AI-Powered Digital Food Menu System featuring real-time AI waitressing, custom recommendation engine, and dynamic order tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

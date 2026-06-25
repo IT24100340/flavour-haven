@@ -1,0 +1,17 @@
+# Render service definition for Flavour Haven
+services:
+  - type: web
+    name: flavour-haven
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: SUPABASE_URL
+        fromService: none
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        fromService: none
+      - key: SUPABASE_ANON_KEY
+        fromService: none
+      - key: GEMINI_API_KEY
+        fromService: none
